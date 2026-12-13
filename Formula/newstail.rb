@@ -5,23 +5,23 @@ class Newstail < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/joaomotap/newstail/releases/download/v1.0.0/newstail-1.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "4bc00ad3d9918a420ed553de5da54e3b61c0286be109093657aa3f3b6bb96613"
+      url "https://github.com/joaomotap/newstail/releases/download/v1.0.1/newstail-1.0.1-aarch64-apple-darwin.tar.gz"
+      sha256 "badac940c95cf9794fa79ed94c5425ed9dca382189ac7630a67f02ed83d28534"
     end
     on_intel do
-      url "https://github.com/joaomotap/newstail/releases/download/v1.0.0/newstail-1.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "5439ffa487d4a44eb707da084c0ec69e5da8a410d6955f1b65b4866c8f29645e"
+      url "https://github.com/joaomotap/newstail/releases/download/v1.0.1/newstail-1.0.1-x86_64-apple-darwin.tar.gz"
+      sha256 "2a9e26976494ffb91275ee23a369d715586fc402e938f13b23366c2fea1f0af9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/joaomotap/newstail/releases/download/v1.0.0/newstail-1.0.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c541fdb57f77df97f0e1f866a2354c9b321c151c85cd14a4aa92a875d8938656"
+      url "https://github.com/joaomotap/newstail/releases/download/v1.0.1/newstail-1.0.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d3d8f67d61d02f71eac946e0c30aee7948cec666ec22952134a5f4136f56040f"
     end
     on_intel do
-      url "https://github.com/joaomotap/newstail/releases/download/v1.0.0/newstail-1.0.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e7dd6e2ed204279cbd16d45cc6cc577970f9d3bcfb298a7a324b452c51c5b4c1"
+      url "https://github.com/joaomotap/newstail/releases/download/v1.0.1/newstail-1.0.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e085c6db30b2ac2acfac46d55b237fe91e8ae2f9fbf468812ea8ec2211fe74c4"
     end
   end
 
